@@ -1,0 +1,88 @@
+/* General layout */
+body {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  background-color: #fff8f0;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.5s, color 0.5s;
+}
+
+/* Centered container */
+.container {
+  max-width: 600px;
+  margin: 80px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.5s, box-shadow 0.5s;
+}
+
+/* Header styling */
+h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+/* Image styling */
+.img-container img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.4s;
+}
+
+.img-container img:hover {
+  transform: scale(1.03);
+}
+
+/* Button styling */
+.toggle-btn {
+  margin-top: 25px;
+  background-color: #00b4d8;
+  border: none;
+  color: white;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.4s, box-shadow 0.4s;
+}
+
+.toggle-btn:hover {
+  background-color: #0096c7;
+  box-shadow: 0 0 15px rgba(0, 150, 199, 0.7);
+}
+
+/* Dark mode */
+body.dark-mode {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+body.dark-mode .container {
+  background-color: #1f1f1f;
+  box-shadow: 0 4px 25px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .subtitle {
+  color: #bbb;
+}
+
+body.dark-mode .toggle-btn {
+  background-color: #f48c06;
+}
+
+body.dark-mode .toggle-btn:hover {
+  background-color: #ffb703;
+  box-shadow: 0 0 15px rgba(255, 183, 3, 0.6);
+}

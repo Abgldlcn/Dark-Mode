@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Activity 3 | Abegail's Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌙 ABEGAIL'S WEBSITE 🌞</h1>
+    <p class="subtitle">Light and Dark Mode Toggle Example</p>
+
+    <div class="img-container">
+      <img src="hd.png" alt="Styled image" />
+    </div>
+
+    <button onclick="toggleDarkMode()" class="toggle-btn">Toggle Dark Mode</button>
+  </div>
+
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+</body>
+</html>
